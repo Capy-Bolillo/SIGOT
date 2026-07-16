@@ -16,7 +16,11 @@
       "PowerShell(Select-String *)",
       "PowerShell(Stop-Process *)",
       "PowerShell(\\(Invoke-WebRequest -Uri http://localhost:8765 -UseBasicParsing -TimeoutSec 5\\).StatusCode)",
-      "PowerShell(\\(Invoke-WebRequest -Uri http://localhost:8765 -UseBasicParsing -TimeoutSec 5\\).Content | Select-String \"href|src\" | Select-Object -First 15 -ExpandProperty Line)"
+      "PowerShell(\\(Invoke-WebRequest -Uri http://localhost:8765 -UseBasicParsing -TimeoutSec 5\\).Content | Select-String \"href|src\" | Select-Object -First 15 -ExpandProperty Line)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
     ]
   }
 }
